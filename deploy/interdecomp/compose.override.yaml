@@ -1,0 +1,5 @@
+services:
+  web:
+    image: interdecomp/server:project-names-44336e0
+  worker:
+    image: interdecomp/server:project-names-44336e0
