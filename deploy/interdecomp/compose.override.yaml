@@ -1,5 +1,5 @@
 services:
   web:
-    image: interdecomp/server:compile-cache-46f3eb6
+    image: interdecomp/server:matched-tasks-1b8eb88
   worker:
-    image: interdecomp/server:compile-cache-46f3eb6
+    image: interdecomp/server:matched-tasks-1b8eb88
