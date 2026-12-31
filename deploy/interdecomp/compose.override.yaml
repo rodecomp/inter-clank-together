@@ -1,5 +1,5 @@
 services:
   web:
-    image: interdecomp/server:matched-tasks-1b8eb88
+    image: interdecomp/server:linked-status-f7ccec2
   worker:
-    image: interdecomp/server:matched-tasks-1b8eb88
+    image: interdecomp/server:linked-status-f7ccec2
