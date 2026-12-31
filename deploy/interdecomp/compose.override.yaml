@@ -1,5 +1,5 @@
 services:
   web:
-    image: interdecomp/server:config-reshape-232e9d1
+    image: interdecomp/server:compile-cache-46f3eb6
   worker:
-    image: interdecomp/server:config-reshape-232e9d1
+    image: interdecomp/server:compile-cache-46f3eb6
