@@ -1,5 +1,5 @@
 services:
   web:
-    image: interdecomp/server:linked-status-f7ccec2
+    image: interdecomp/server:placeholder-paths-74f9e06
   worker:
-    image: interdecomp/server:linked-status-f7ccec2
+    image: interdecomp/server:placeholder-paths-74f9e06
